@@ -1,0 +1,22 @@
+{
+  "name": "ASTRAL SURGE \u2014 Divya Yuddha",
+  "short_name": "Astral Surge",
+  "description": "Indian mythology-inspired 2D archery battle game with 11 Astras and 7 Bow Skins.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#040714",
+  "theme_color": "#040714",
+  "icons": [
+    {
+      "src": "./assets/Hero.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "./assets/Hero.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
