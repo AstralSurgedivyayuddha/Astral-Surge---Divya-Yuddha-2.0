@@ -816,7 +816,7 @@
     SKINS: 'as_skins_v7', EQUIP_SKIN: 'as_eqskin_v7', ACH: 'as_ach_v7'
   };
 
-  let coins = 99999, bestScore = 0, maxStageReached = 1, bestEndlessKills = 0, runEndlessKills = 0, freeSpins = 1;
+  let coins = 150, bestScore = 0, maxStageReached = 1, bestEndlessKills = 0, runEndlessKills = 0, freeSpins = 1;
   let stageStarsMap = {};
   let unlocked = new Set(ASTRAS.filter(a => a.defaultUnlocked).map(a => a.id));
   let unlockedSkins = new Set(['gold']);
@@ -829,7 +829,7 @@
 
   function loadProgress() {
     try {
-      coins = Math.max(99999, Number(localStorage.getItem(KEYS.COINS) || 0));
+      coins = Math.max(150, Number(localStorage.getItem(KEYS.COINS) || 0));
       bestScore = Number(localStorage.getItem(KEYS.BEST) || 0);
       bestEndlessKills = Number(localStorage.getItem(KEYS.ENDLESS) || 0);
       maxStageReached = Math.max(1, Number(localStorage.getItem(KEYS.MAX_STAGE) || 1));
@@ -870,7 +870,7 @@
     } catch (_) {}
   }
   function resetAllProgress() {
-    coins = 99999; bestScore = 0; maxStageReached = 1; bestEndlessKills = 0; stageStarsMap = {}; freeSpins = 1;
+    coins = 999; bestScore = 0; maxStageReached = 1; bestEndlessKills = 0; stageStarsMap = {}; freeSpins = 1;
     unlocked = new Set(ASTRAS.filter(a => a.defaultUnlocked).map(a => a.id));
     unlockedSkins = new Set(['gold']); equippedSkinId = 'gold';
     ASTRAS.forEach(a => astraLevels[a.id] = 1);
